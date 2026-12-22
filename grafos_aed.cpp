@@ -315,10 +315,10 @@ int main() {
 
     string archivo;
     switch (ds) {
-        case 1: archivo = "dataset/ue_27_capitales.csv"; break;
-        case 2: archivo = "dataset/ue_top_100.csv"; break;
-        case 3: archivo = "dataset/ue_top_500.csv"; break;
-        case 4: archivo = "dataset/ue_top_1000.csv"; break;
+        case 1: archivo = "dataset/geoname/ue_27_capitales.csv"; break;
+        case 2: archivo = "dataset/geoname/ue_top_100.csv"; break;
+        case 3: archivo = "dataset/geoname/ue_top_500.csv"; break;
+        case 4: archivo = "dataset/geoname/ue_top_1000.csv"; break;
         default: cout << "Opcion invalida.\n"; return 1;
     }
 
