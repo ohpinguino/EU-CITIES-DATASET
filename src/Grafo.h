@@ -1,5 +1,5 @@
-#ifndef GRAFO_HPP
-#define GRAFO_HPP
+#ifndef GRAFO_H
+#define GRAFO_H
 
 #include <string>
 #include <unordered_map>
@@ -49,4 +49,4 @@ public:
     void kruskal(const std::string& archivoTxt, const std::string& archivoCsv) const;
 };
 
-#endif // GRAFO_HPP
+#endif // GRAFO_H
